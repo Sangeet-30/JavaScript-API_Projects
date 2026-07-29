@@ -3,34 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Shopping </title>
+
+    <title>Shopping Website</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 
 </head>
+
 <body>
 
-    <header> Shopping Site </header>
+    <header> Shopping Website </header>
 
     <div id="feature">
         <div id="searchBox">
-            <input id="search" type="search">
-            <input id="searchBtn" type="button" value=" 🔍︎ ">
+            <input id="search" type="search" placeholder="Search Products">
+
+            <button id="searchBtn">
+                🔍
+            </button>
         </div>
 
         <select id="filter">
-            <option value=""> Select Category</option>
-            <option value="men's clothing"> Men's Clothing </option>
-            <option value="jewelery"> Jewelery </option>
-            <option value="electronics"> Electronics </option>
-            <option value="women's clothing"> Women's Clothing </option>
-        </select>
 
+            <option value=""> Select Category</option>
+
+            <option value="men's clothing"> Men's Clothing </option>
+
+            <option value="jewelery"> Jewelery </option>
+
+            <option value="electronics"> Electronics </option>
+
+            <option value="women's clothing"> Women's Clothing </option>
+
+        </select>
+    
     </div>
-    
-    <div id="container"></div>
-    
+
+
+    <div id="container">
+        <!-- Products will be displayed here -->
+    </div>
+
+
+
+    <script src="script.js"></script>
+
 </body>
 </html>
 
-<script src="script.js"></script>
 
