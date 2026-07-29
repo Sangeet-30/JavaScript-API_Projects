@@ -161,6 +161,14 @@ p{
     cursor: pointer;
 }
 
+footer{
+    margin-top: 30px;
+    padding: 18px;
+    text-align: center;
+    color: #666;
+    font-size: 15px;
+}
+
 
 
 
@@ -179,5 +187,7 @@ p{
     }
 
 }
+
+
 
 
