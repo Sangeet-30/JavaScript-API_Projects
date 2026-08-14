@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div id="heading">
+        <h1>Weather App</h1>
+        <img src="./images/weather-logo.png" alt="logo" height="50" />
+      </div>
+    </header>
+
+    <main id="container">
+      <section id="search-sec">
+        <input
+          id="search"
+          type="search"
+          placeholder="Search for your city..."
+        />
+        <button id="searchBtn">Search 🔍</button>
+      </section>
+
+      <section id="dashboard">
+        
+        <div id="currentWeather">
+          <h2 class="cityName">Delhi</h2>
+          <p class="dayTime">Monday, 12:00 PM</p>
+          <div class="currentTempBox">
+            <p class="currentTemp">28°C</p>
+            <p class="currentTempLogo">🌤️</p>
+          </div>
+          <p class="currentClimate">Cloudy</p>
+        </div>
+
+        <div id="infoBoxes">
+          <div class="infoCard cards">
+            <p class="infoName">Humidity</p>
+            <p id="humidity" class="infoDetail">64%</p>
+          </div>
+
+          <div class="infoCard cards">
+            <p class="infoName">Wind Speed</p>
+            <p id="windSpeed" class="infoDetail">12 Km/h</p>
+          </div>
+
+          <div class="infoCard cards">
+            <p class="infoName">Visibility</p>
+            <p id="visibility" class="infoDetail">10 mi</p>
+          </div>
+
+          <div class="infoCard cards">
+            <p class="infoName">UV Index</p>
+            <p id="uvIndex" class="infoDetail">5 (Moderate)</p>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="forecast-sec">
+        <h2>5-day Forecast</h2>
+        <div id="forecastBox">
+          <!-- 1 -->
+          <div class="forecastCard cards">
+            <span class="forecastDay">Mon</span>
+            <span class="forecastLogo">🌤️</span>
+            <span class="forecastTemp">32°C</span>
+            <span class="forecastRange">15°C-45°C</span>
+          </div>
+          <!-- 2 -->
+          <div class="forecastCard cards">
+            <span class="forecastDay">Mon</span>
+            <span class="forecastLogo">🌤️</span>
+            <span class="forecastTemp">32°C</span>
+            <span class="forecastRange">15°C-45°C</span>
+          </div>
+          <!-- 3 -->
+          <div class="forecastCard cards">
+            <span class="forecastDay">Mon</span>
+            <span class="forecastLogo">🌤️</span>
+            <span class="forecastTemp">32°C</span>
+            <span class="forecastRange">15°C-45°C</span>
+          </div>
+          <!-- 4 -->
+          <div class="forecastCard cards">
+            <span class="forecastDay">Mon</span>
+            <span class="forecastLogo">🌤️</span>
+            <span class="forecastTemp">32°C</span>
+            <span class="forecastRange">15°C-45°C</span>
+          </div>
+          <!-- 5 -->
+          <div class="forecastCard cards">
+            <span class="forecastDay">Mon</span>
+            <span class="forecastLogo">🌤️</span>
+            <span class="forecastTemp">32°C</span>
+            <span class="forecastRange">15°C-45°C</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+
+    <footer>
+      🌤️ Weather App • Built by <strong>Sangeet</strong>
+      <br />
+      HTML • CSS • JavaScript • Weather API
+    </footer >
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+
+  </body>
+</html>
