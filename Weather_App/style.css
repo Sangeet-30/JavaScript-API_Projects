@@ -241,6 +241,34 @@ footer {
 }
 
 
+#message {
+    position: fixed;
+    top: 1.5rem;
+    left: 50%;
+    z-index: 1000;
+
+    padding: 0.9rem 1.3rem;
+    border-radius: 0.7rem;
+    background: #ffffff;
+    color: #1e3c72;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+
+    opacity: 0;
+    transform: translate(-50%, -120%);
+    transition: 0.3s ease;
+    pointer-events: none;
+}
+
+#message.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+
 
 
 /* Tablet */
@@ -298,5 +326,12 @@ footer {
 
     #forecastBox {
         grid-template-columns: 1fr;
+    }
+
+    #message {
+        width: calc(100% - 2rem);
+        top: 1rem;
+        padding: 0.8rem 1rem;
+        font-size: 0.9rem;
     }
 }
